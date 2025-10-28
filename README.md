@@ -26,6 +26,8 @@ BibTeX:
 	  doi={10.1785/0220220117},
 	}
 
+This paper and its induced works can be found at https://utexas.box.com/s/rlljet3knohbgk1zeitqyqkq61ddq1kf. 
+
 -----------
 ## Copyright
     Authors of the dasdenoising paper, 2021-present
